@@ -1,0 +1,12 @@
+.DS_Store
+dump.rdb
+minired
+minired.dSYM/
+test_sds
+test_sds.dSYM/
+test_list.dSYM/
+test_resp.dSYM/
+test_skiplist.dSYM/
+*.dSYM/
+*.o
+*.out
